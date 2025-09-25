@@ -1,0 +1,12 @@
+# .gitignore
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.DS_Store
+.env
+.env.*
+.idea/
+.vscode/
+*.db
